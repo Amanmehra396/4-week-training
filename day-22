@@ -1,0 +1,93 @@
+Topic: Practice of Routing in React
+
+Task Assigned
+
+Day 22 was the final day of my four-week Web Development training.
+
+During the training period, I learned different concepts related to HTML, CSS, JavaScript, and React.
+
+On this day, I practiced different questions and practical tasks based on Routing in React. The main objective was to revise and practically implement the routing concepts learned in the previous session.
+
+Topics Practiced
+
+React Routing
+
+react-router-dom
+
+BrowserRouter
+
+Routes
+
+Route
+
+Link
+
+Navigation Between Pages
+
+Creating Multiple Components
+
+Connecting Components with Different URLs
+
+Single Page Application Navigation
+
+Theory
+
+What is Routing?
+
+Routing is the process of navigating between different pages or views of an application.
+
+In React, Routing allows different components to be displayed according to the current URL.
+
+For example:
+
+/ → Home Page
+
+/about → About Page
+
+/contact → Contact Page
+
+Practical Work
+
+During this session, I practiced creating different components and connecting them through React Router.
+
+The practical work included:
+
+Creating Home, About, and Contact components.
+
+Setting up BrowserRouter.
+
+Defining different routes using Routes and Route.
+
+Using Link to navigate between pages.
+
+Testing navigation through different URLs.
+
+Practicing routing-related questions.
+
+Importance of Routing
+
+Makes navigation easier.
+
+Helps create multiple views.
+
+Avoids complete webpage reloading during navigation.
+
+Improves user experience.
+
+Helps organize large React applications.
+
+Overall Learning Outcomes
+
+Revised the concepts of React Routing.
+
+Practiced creating multiple pages.
+
+Improved understanding of React Router.
+
+Learned to connect components with different URLs.
+
+Improved practical React development skills.
+
+Training Conclusion
+
+The four-week Web Development training helped me understand the fundamentals of web development and practical implementation of different technologies. I gained knowledge of HTML, CSS, JavaScript, and React. I also improved my understanding of component-based development, Props, State, Hooks, and Routing.
