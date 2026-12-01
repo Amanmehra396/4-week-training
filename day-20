@@ -1,0 +1,95 @@
+Topic: Practical Implementation of React State and Hooks
+
+Task Assigned
+
+The task for Day 20 was to practically implement React State, Hooks, Event Handling, Conditional Rendering, and Dynamic UI Updates.
+
+During this session, I completed three practical tasks using the useState Hook.
+
+Task 1: Increment and Decrement Counter
+
+Objective:
+
+To create a counter application in which the value increases when the Increment button is clicked and decreases when the Decrement button is clicked.
+
+Theory:
+
+The useState Hook is used to store and update the counter value.
+
+Example:
+
+const [count, setCount] = useState(0);
+
+function increment() {
+  setCount(count + 1);
+}
+
+function decrement() {
+  setCount(count - 1);
+}
+
+When the user clicks a button, the State is updated and the new counter value is displayed.
+
+Task 2: Show and Hide Input and Output
+
+Objective:
+
+To create a practical application that displays or hides input and output content based on a button click.
+
+Theory:
+
+Conditional Rendering is used to display different content depending on a condition.
+
+The useState Hook manages whether the content is visible or hidden.
+
+Example:
+
+const [show, setShow] = useState(false);
+
+When the button is clicked, the visibility State changes and the application displays or hides the content.
+
+Task 3: Dark Mode and Light Mode Toggle
+
+Objective:
+
+To create a webpage that allows users to switch between Dark Mode and Light Mode.
+
+Theory:
+
+The useState Hook is used to manage the current theme of the application.
+
+Light Mode displays a light background.
+
+Dark Mode displays a dark background.
+
+A toggle button switches between both themes.
+
+Concepts Practiced
+
+React State
+
+useState Hook
+
+Event Handling
+
+Button Click Events
+
+Conditional Rendering
+
+Dynamic UI Updates
+
+Interactive Components
+
+Learning Outcomes
+
+Practiced the useState Hook.
+
+Learned how to handle button click events.
+
+Created an interactive counter.
+
+Understood conditional rendering.
+
+Implemented show and hide functionality.
+
+Learned how to switch between Dark Mode and Light Mode.
