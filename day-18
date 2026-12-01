@@ -1,0 +1,52 @@
+Topic: Understanding and Using Props in React
+
+Task Assigned
+
+The task for Day 18 was to understand Props in React and learn how to pass data from one component to another.
+
+During this session, I learned how parent components communicate with child components using Props.
+
+Theory
+
+What are Props in React?
+
+Props stands for Properties. Props are used to pass data from a parent component to a child component.
+
+They help make components reusable because the same component can display different information depending on the values passed to it.
+
+Why are Props Used?
+
+To pass data between components.
+
+To make components reusable.
+
+To display dynamic information.
+
+To maintain better code organization.
+
+To share information between parent and child components.
+
+Parent and Child Components
+
+Parent Component: The component that sends data.
+
+Child Component: The component that receives data through Props.
+
+Practical Implementation
+
+Example:
+
+function Greeting(props) {
+  return <h2>Hello, {props.name}</h2>;
+}
+
+function App() {
+  return (
+    <div>
+      <Greeting name="Amandeep" />
+      <Greeting name="Student" />
+    </div>
+  );
+}
+
+export default App;
