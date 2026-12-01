@@ -1,0 +1,93 @@
+Topic: Understanding State and Hooks in React
+
+Task Assigned
+
+The task for Day 19 was to understand State in React and learn how React manages changing data inside components.
+
+During this session, I learned about State, Initial State, View State, and React Hooks, especially the useState Hook.
+
+Theory
+
+What is State in React?
+
+State is used to store and manage data that can change during the execution of an application.
+
+For example:
+
+Counter values
+
+User input
+
+Login status
+
+Form data
+
+Selected items
+
+Theme settings
+
+When the State changes, React updates the user interface automatically.
+
+What are React Hooks?
+
+React Hooks are special functions that allow functional components to use React features such as State.
+
+Some commonly used Hooks include:
+
+useState
+
+useEffect
+
+useContext
+
+useRef
+
+What is useState?
+
+The useState Hook is used to create and update State in a functional component.
+
+Syntax:
+
+const [count, setCount] = useState(0);
+
+Explanation:
+
+count: Stores the current value.
+
+setCount: Updates the value.
+
+useState(0): Sets the initial value to 0.
+
+Types of State
+
+1. Initial State
+
+Initial State is the starting value of a component's State.
+
+2. View State
+
+View State controls what is displayed on the screen, such as showing or hiding content.
+
+How State Works
+
+Create State using useState.
+
+Assign an initial value.
+
+Use the State variable in JSX.
+
+Update the State using its setter function.
+
+React re-renders the component to display the updated value.
+
+Learning Outcomes
+
+Learned the concept of State.
+
+Understood React Hooks.
+
+Learned the useState Hook.
+
+Understood how to update State.
+
+Learned how State changes affect the user interface.
