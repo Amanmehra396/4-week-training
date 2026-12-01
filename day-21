@@ -1,0 +1,102 @@
+Topic: Routing in React
+
+Task Assigned
+
+The task for Day 21 was to understand Routing in React and learn how to navigate between different pages of a web application using React Router.
+
+During this session, I learned how to create multiple pages and connect them using different URLs without completely reloading the webpage.
+
+Theory
+
+What is Routing?
+
+Routing is the process of navigating between different pages or views of a web application.
+
+In React, Routing allows different components to be displayed based on the current URL.
+
+For example:
+
+/ → Home Page
+
+/about → About Page
+
+/contact → Contact Page
+
+What is React Router?
+
+React Router is a library used to manage navigation between different pages in a React application.
+
+It helps create a Single Page Application (SPA), where users can navigate between pages without a complete page reload.
+
+Important Concepts of React Router
+
+1. BrowserRouter
+
+BrowserRouter is used to enable routing in a React application.
+
+2. Routes
+
+Routes is used to group different route definitions.
+
+3. Route
+
+Route connects a particular URL path with a component.
+
+4. Link
+
+Link is used to navigate between different pages without reloading the entire webpage.
+
+Practical Implementation
+
+First, React Router was installed using:
+
+npm install react-router-dom
+
+Example:
+
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Link
+} from "react-router-dom";
+
+function Home() {
+  return <h1>Home Page</h1>;
+}
+
+function About() {
+  return <h1>About Page</h1>;
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <nav>
+        <Link to="/">Home</Link>
+        <Link to="/about">About</Link>
+      </nav>
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
+
+Learning Outcomes
+
+Learned the concept of Routing.
+
+Understood React Router.
+
+Learned how to install react-router-dom.
+
+Practiced BrowserRouter, Routes, Route, and Link.
+
+Learned how to create multiple pages.
+
+Understood navigation in Single Page Applications.
